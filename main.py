@@ -10,6 +10,6 @@ st.subheader('Summary')
 option = st.selectbox('Select an option', ['Null Values', 'Describe'])
 
 if option == 'Null Values':
-    df.isnull().sum()
+    st.write(df.isnull().sum())
 else:
-    df.describe()
+    st.write(df.describe())
