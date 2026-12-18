@@ -7,4 +7,9 @@ st.subheader('Data Preview')
 st.dataframe(df)
 
 st.subheader('Summary')
-st.write(df.describe())
+option = st.selectbox('Select an option', ['Null Values', 'Describe'])
+
+if option == 'Null Values':
+    df.isnull().sum()
+else:
+    df.describe()
